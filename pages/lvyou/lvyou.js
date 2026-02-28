@@ -1,0 +1,6 @@
+
+Page({
+  data: {
+    loading: false,
+  },
+})

@@ -1,0 +1,38 @@
+<!--pages/list/list.wxml-->
+<!--搜索框-->
+<view class="search">
+	<view class="l">
+		<image src="/images/ssk2.png"></image>
+		<form action="#">
+			<input type="text" placeholder="热门" />
+		</form>
+	</view>
+</view>
+<view>
+  <!-- 左侧菜单 -->
+  <scroll-view  class="left-menu" scroll-y="true" style="height:100%">
+    <view wx:for="{{listData}}" wx:key="{{index}}" class="left-menu-common {{activeIndex===index?'left-menu-selected':'left-menu-unselect'}}"data-index="{{index}}" bindtap="selectMenu">
+      <view class="list-menu-name">{{item.name}}</view>
+    </view>
+  </scroll-view>
+  <!-- 右侧菜单栏 -->
+  <scroll-view scroll-y="true" style="height:1200rpx;" bindscroll="scroll" scroll-into-view="{{toView}}" class="foods-wrapper" scroll-with-animation="true">
+    <view class="content" id="a{{index}}" wx:for="{{listData}}" wx:key="lists">
+      <view class="list-tab">
+        <view class="list-name">{{item.name}}</view>
+        <view class="cont">
+          <view class="cont_left" wx:for="{{item.cont_left}}" wx:for-item="items" wx:key="lists" wx:for-index="indexs" id="goodsShowLeft">
+            <view class="goodsBox">
+              <view class="a">
+                <image src="{{items.image_url}}" class="goodsImg" id="goodsImg"/>
+                <view class="goodsName" id="goodsName">{{items.goodsName}}</view>
+                <view class="goodsPrice" id="goodsPrice">{{items.goodsPrice}}</view>
+                <view class="goodsFlag" id="goodsFlag"  style="background-color:{{items.color}}">{{items.goodsFlag}}</view>
+              </view>
+            </view> 
+          </view>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+</view>

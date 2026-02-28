@@ -1,0 +1,114 @@
+<!--pages/xiangqing/xiangqing.wxml-->
+<!-- 轮播图 -->
+<view class="xqbox">
+  <swiper>
+    <swiper-item>
+      <image src="{{listData.src}}" mode="" />
+    </swiper-item>
+  </swiper>
+  <!-- 轮播图中文字 -->
+  <view class="text">
+    <view class="dp">店铺</view>
+    <view style="text-indent: 0.5em;">
+      <view style="font-size: 32rpx;font-weight: 700;letter-spacing: 1rpx;">
+        {{listData.brief}}
+      </view>
+      <view style="font-size: 20rpx;float: left;">
+        ￥
+        <text style="font-size: 32rpx;font-weight: 700;">{{listData.price}}</text>
+        /人
+      </view>
+    </view>
+  </view>
+</view>
+<view class="xqbox2">
+  <!-- 简介 -->
+  <view class="nr1">
+    <view class="jiej">
+      <view class="js">
+        <p style="color: #fff;background-color: #000;padding: 0 14rpx;border-radius: 5rpx;font-weight: 700;">简介</p>
+        它不仅探索和记录了自然地理的万千概貌，还定格了野生动物、人文、历史、社会珍贵而动人的经典瞬间。这些让人叹为观止的照片和故事反映着我们所处世界的广阔视野，极富美感和诗意的视角导引着我们重新认识世界。
+      </view>
+      <p style="color: rgb(163, 163, 163);padding: 5rpx 18rpx;border-radius: 10rpx;letter-spacing: 1rpx;border: 1px solid #ccc;">海鲜餐</p>
+    </view>
+    <!-- 点评 -->
+    <view class="diaoping">
+      <text>4.8分</text>
+      <text>很好</text>
+      <view style="font-size: 26rpx;line-height: 45rpx;letter-spacing: 1rpx;">
+        “在整个旅程最贴心的一晚了”
+        <text style="margin-left: 60rpx;letter-spacing: 1rpx;">点评 ></text>
+      </view>
+    </view>
+  </view>
+  <!-- 服务优惠 -->
+  <view class="nr2">
+    <view class="fuwu">
+      <view class="fw">
+        <text style="font-size: 24rpx;color: #ccc;margin-right: 20rpx;">服务</text>
+        <image src="/images/dd.png" />
+        <text style="font-size: 24rpx;color: #2cb12a;margin-left: 10rpx;">放心游·无购物·无自费·成团保障·险</text>
+        <text style="margin-left: 223rpx;">></text>
+      </view>
+      <view class="yh2">
+        <text style="font-size: 24rpx;color: #ccc;margin-right: 20rpx;">优惠</text>
+        <p style="color: sandybrown;padding: 5rpx 18rpx;border-radius: 5rpx;letter-spacing: 1rpx;border: 1px solid sandybrown;font-size: 24rpx;">
+          海鲜餐
+        </p>
+        <text style="margin-left: 450rpx;color: sandybrown;font-size: 24rpx;">优惠 ></text>
+      </view>
+    </view>
+  </view>
+  <!-- 特色 -->
+  <view class="nr3">
+    <h3 style="font-size: 36rpx;font-weight: 700;display: block;margin-bottom: 20rpx;">特色</h3>
+    <view>
+      <image src="/images/banner_1.png" />
+    </view>
+  </view>
+  <!-- 推荐 -->
+  <view style="width: 140rpx;margin: 20rpx auto;color: rgb(143, 140, 138);">
+    更多推荐
+  </view>
+  <view class="nrtj">
+    <view class="pk">
+      <image src="/images/wj3.png"></image>
+      <p>【北京】【沉浸式互动体验戏剧】悬疑喜剧【完美犯罪之网红侦探】环境式|开心法庭谋杀推理｜喜剧舞台剧</p>
+      <view style="font-size: 20rpx;margin-left: 20rpx;margin-top: 10rpx;">
+        <text style="color: rgb(243, 67, 13);">￥</text>
+        <text style="font-size: 32rpx;font-weight: 700;color: rgb(243, 67, 13);">69</text>
+        <text style="color: #ccc;"> 起</text>
+      </view>
+    </view>
+    <view class="pk">
+      <image src="/images/jq.png"></image>
+      <p>惊奇队长2 卡罗尔·丹弗斯从残暴的克里人手中夺回了属于自己的身份，也对至高智慧完成了复仇。然而，意想不到的后果出现了。面对动荡脆弱的宇宙，她毅然决然地挺身而出。执行任务时，她来到一个神秘的特殊虫洞。在这里，她与另外两位女英雄产生了能力纠缠——一位是来自泽西市、惊奇队长的超级粉丝卡玛拉·克汗（惊奇少女），另一位是曾与卡罗尔亲密无间的小侄女、如今长大在天剑局（S.A.B.E.R.）担任宇航员的莫妮卡·兰博队长。看似不搭界的三人必须齐心协力，以“惊奇联盟”的身份拯救宇宙。</p>
+      <view style="font-size: 20rpx;margin-left: 20rpx;margin-top: 10rpx;">
+        <text style="color: rgb(243, 67, 13);">￥</text>
+        <text style="font-size: 32rpx;font-weight: 700;color: rgb(243, 67, 13);">79</text>
+        <text style="color: #ccc;"> 起</text>
+      </view>
+    </view>
+  </view>
+  <!-- 底部导航栏 -->
+  <view class="dib" style="box-shadow: 0 -3px 10px 1px rgba(0, 0, 0, .2);">
+    <view class="did_tp">
+      <view class="didtp">
+        <image src="/images/shangjia.png"></image>
+        <text>商家</text>
+      </view>
+      <view class="didtp">
+        <image src="/images/shoucang.png"></image>
+        <text>收藏</text>
+      </view>
+      <view class="didtp">
+        <image src="/images/kefu.png"></image>
+        <text>客服</text>
+      </view>
+    </view>
+    <view class="did_bt">
+      <view bindtap="onAdd">加入购物车</view>
+      <view bindtap="gostart">立即预订</view>
+    </view>
+  </view>
+</view>

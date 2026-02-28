@@ -1,0 +1,149 @@
+/* pages/list/list.wxss */
+page {
+  display: flex;
+  flex-direction: column;
+}
+/*搜索框*/
+.search {
+  margin-top: 50rpx;
+  padding: 10rpx;
+}
+
+.search .l{
+  width: 510rpx;
+  height: 70rpx;
+  display: flex;
+  align-items: center;
+  border: 4rpx solid;
+  border-image: linear-gradient(to right, #8f41e9, #578aef) 1;
+}
+
+.search input {
+  text-align: left;
+  text-indent: 0.4em;
+  background-color: #fff;
+}
+
+.search image {
+  width: 45rpx;
+  height: 45rpx;
+  margin-left: 10rpx;
+}
+/* 折扣信息区 */
+.discount{
+  width: 100%;
+  height: 70rpx;
+  line-height: 70rpx;
+  background: #fef9e6;
+  font-size: 28rpx;
+  text-align: center;
+  color: #999;
+  z-index: 111;
+}
+.discount-txt{
+  color:#fff;
+  padding:5rpx 10rpx;
+  background: red;
+  margin-right: 15rpx;
+}
+/* 左侧菜单 */
+.left-menu{
+  width:160rpx;
+  font-size:28rpx;
+  position: absolute;
+  left:0px;
+  z-index: 10;
+}
+/* 子菜单公共样式 */
+.left-menu-common{
+  height: 100rpx;
+  line-height: 100rpx;
+  text-align: center;
+}
+/* 子菜单未选中样式 */
+.left-menu-unselect{
+  color: #6C6C6C;
+  border-bottom:1px solid #E3E3E3;
+  background:#F9F9F9;
+}
+/* 子菜单选中样式 */
+.left-menu-selected{
+  color: #FF9C35;
+  border-left:3px solid #FF9C35;
+  background:white;
+}
+/* 右侧菜单 */
+.list-tab{
+  margin-left:170rpx;
+  background:#f3f6f6;
+  padding:2px;
+}
+.list-name{
+  margin-bottom: 20rpx;
+  font-size:25rpx;
+  color:#FF9C35;
+}
+/* 网页内容content */
+.cont{
+  display: flex;
+  align-content: flex-start;
+  flex-flow: row wrap;
+}
+.cont_left{
+  width: 34vw;
+  margin-left: 3vw;
+}
+/*商品卡片*/
+.goodsBox {
+	width: 34vw;
+	background-color: rgb(255, 255, 255);
+	border-radius: 10px;
+	overflow: hidden;
+	margin-bottom: 3vw;
+}
+
+.goodsBox .a {
+	display: flex;
+	flex-direction: column;
+	width: 34vw;
+}
+
+.goodsBox .a .goodsImg {
+  width: 34vw;
+  height: 34vw;
+	margin-bottom: 1vw;
+}
+
+.goodsBox .a .goodsName {
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow: hidden;
+	font-size: 3vw;
+  color: #333;
+  margin-left: 2vw;
+}
+
+.goodsBox .a .goodsPrice {
+	font-size: 4vw;
+  color: #666666;
+  margin-left: 2vw;
+  margin-bottom: 1vw;
+}
+
+.goodsBox .a .goodsInfo {
+	font-size: 3vw;
+	color: #a4a4a4;
+	margin: 0 2vw 1vw;
+}
+
+.goodsBox .a .goodsFlag {
+	width: 7vw;
+	height: 5vw;
+	font-size: 3vw;
+	color: #fff;
+	margin: 0 2vw 1vw;
+	text-align: center;
+	line-height: 5vw;
+	border-radius: 5px;
+}

@@ -1,0 +1,79 @@
+<!--pages/my/my.wxml-->
+<view class="box">
+  <view class="tx">
+    <view class="bj">
+      <image src="/images/zybj1-2.png" mode="" />
+    </view>
+    <view class="img">
+      <view class="wd2">
+        <view><image src="{{tousrc}}" /></view>
+        <view class="mz" wx:if="{{judgedeng}}">
+          {{nick}}
+          <text style="font-size: 24rpx;color: rgb(255, 30, 0);">修改</text>
+        </view>
+        <view class="dl" wx:if="{{!judgedeng}}" bindtap="getuserinfo">点击登录</view>
+      </view>
+      <view class="sz" bindtap="gostart" wx:if="{{judgedeng}}">
+        <view class="iconfont icon-shezhi"></view>
+      </view>
+    </view>
+  </view>
+  <view class="lll">
+    <image src="/images/hy.png" mode="" />
+    <text wx:if="{{judgedeng}}">{{nick}}</text>
+    <text wx:if="{{!judgedeng}}">欢迎</text>
+  </view>
+  <!-- 九宫格 -->
+  <view class="grids">
+    <view class="item">
+      <view class="rp">
+        <image src="/images/dd.png"></image>
+        <text>订单查询</text>
+      </view>
+      <view class="jt">
+        <image src="/images/jt.png" mode="" />
+      </view>
+    </view>
+    <view class="item">
+      <view class="rp">
+        <image src="/images/bz.png"></image>
+        <text>帮助中心</text>
+      </view>
+
+      <view class="jt">
+        <image src="/images/jt.png" mode="" />
+      </view>
+    </view>
+    <view class="item">
+      <view class="rp">
+        <image src="/images/kefu.png"></image>
+        <text>在线客服</text>
+      </view>
+
+      <view class="jt">
+        <image src="/images/jt.png" mode="" />
+      </view>
+    </view>
+    <view class="item">
+      <view class="rp">
+        <image src="/images/yj.png"></image>
+        <text>意见反馈</text>
+      </view>
+      <view class="jt">
+        <image src="/images/jt.png" mode="" />
+      </view>
+    </view>
+    <view class="item" style="margin-left: 6rpx;">
+      <view class="rp">
+        <image src="/images/tj.png"></image>
+        <text>推荐给好友</text>
+      </view>
+      <view class="jt" style="margin-right: 17rpx;">
+        <image src="/images/jt.png" mode="" />
+      </view>
+    </view>
+  </view>
+  <view bindtap="cancledeng" wx:if="{{judgedeng}}" style="width: 85%;height: 100rpx;text-align: center;line-height: 100rpx;background-color: rgb(255, 0, 0);color: #fff;border-radius: 20rpx;margin: 20rpx auto;font-weight: 700;font-size: 46rpx;">
+    退出
+  </view>
+</view>

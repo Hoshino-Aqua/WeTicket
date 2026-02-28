@@ -1,0 +1,141 @@
+/* pages/my/my.wxss */
+.box {
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(236, 230, 230);
+}
+
+.bj{
+  overflow: hidden;
+}
+
+.bj image{
+  width: 100vw;
+  height: 336rpx;
+}
+
+.tx {
+  width: 100vw;
+  height: 260rpx;
+}
+
+.tx .img {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  bottom: 240rpx;
+  left: 50rpx;
+}
+
+.tx .img .wd2 {
+  display: flex;
+  align-items: center;
+  text-indent: 1em;
+  color: #c7c7c7;
+  margin-left: 25rpx;
+}
+.tx .img .wd2 .dl{
+  width: 360rpx;
+  color: #ffffff;
+  letter-spacing: 3rpx;
+  font-size: 46rpx;
+  text-align: center;
+}
+.tx .img .sz {
+  width: 100rpx;
+  height: 50rpx;
+  color: #ffffff;
+  margin-right: 25rpx;
+}
+
+.mz {
+  font-size: 34rpx;
+  margin-bottom: 10rpx;
+  color: #ffffff;
+}
+.gx {
+  font-size: 18rpx;
+}
+
+.tx .img .wd2 image {
+  border-radius: 50%;
+  background-color: rgb(255, 255, 255);
+  width: 120rpx;
+  height: 120rpx;
+}
+
+.lll{
+  width: 710rpx;
+  height: 90rpx;
+  background-color: #F3D4A6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  top: -10rpx;
+  margin: 0 auto;
+  border-radius: 10rpx;
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #d1b723;
+}
+
+.lll image{
+  width: 70rpx;
+  height: 70rpx;
+  margin-right: 20rpx;
+}
+
+/* 九宫格 */
+.grids {
+  width:710rpx;
+  margin: 0 auto;
+  overflow: hidden;
+  margin-top: 10rpx;
+  border-radius: 20rpx;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  box-shadow: 8px 2px 5px rgb(207, 207, 207);
+}
+
+.grids .item {
+  width: 100vw;
+  height: 100rpx;
+  box-sizing: border-box;
+  border-bottom: 1rpx solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.grids .item:nth-child(5){
+  border-bottom: 0;
+}
+
+.rp{
+  display: flex;
+  align-items: center;
+  margin-right: 200rpx;
+  position: relative;
+  right: 60rpx;
+  text-indent: 1em;
+}
+.grids .item image {
+  width: 50rpx;
+  height: 50rpx;
+}
+
+.grids .item text {
+  font-size: 24rpx;
+  color: rgb(102, 101, 101);
+}
+
+.grids .item .jt{
+  position: relative;
+  right: 900;
+}
+
+.grids .item .jt image {
+  width: 30rpx;
+  height: 30rpx;
+}

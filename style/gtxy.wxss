@@ -1,0 +1,32 @@
+/*搜索框*/
+.search {
+  margin-top: 20rpx;
+  padding: 10rpx;
+  height: 90rpx;
+  padding-top: 47rpx;
+}
+
+.search .l{
+  width: 450rpx;
+  height: 57rpx;
+  display: flex;
+  margin-left: 30rpx;
+  align-items: center;
+  border-radius: 30rpx;
+  background-color: rgb(243, 238, 238,.7);
+}
+
+.search input {
+  text-align: left;
+  text-indent: 0.4em;
+}
+
+.search text {
+  font-size: 36rpx;
+  margin:0 20rpx;
+}
+.tbt{
+  width: 100vw;
+  height: 130rpx;
+  background:linear-gradient(to top,rgba(255, 255, 255, 0),rgb(25, 253, 55) 90%);
+}

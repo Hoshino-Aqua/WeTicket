@@ -1,0 +1,174 @@
+/* pages/xiangqing/xiangqing.wxss */
+page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+/* 轮播图 */
+.xqbox{
+  height: 470rpx;
+}
+swiper {
+  width: 100vw;
+  height: 450rpx;
+}
+swiper-item image {
+  width: 100%;
+  height: 100%;
+}
+.xqbox .text {
+  position: relative;
+  width: 100vw;
+  height: 150rpx;
+  color: #fff;
+  bottom: 150rpx;
+  margin: 0 auto;
+  background:linear-gradient(to bottom,rgba(255, 255, 255, 0),rgb(43, 42, 42) 80%);
+}
+.xqbox .text .dp {
+  width: 100rpx;
+  height: 50rpx;
+  border-radius: 20rpx;
+  margin: 10rpx 17rpx ;
+  color: #532906;
+  font-size: 26rpx;
+  text-align: center;
+  line-height: 45rpx;
+  background-color: #FF7200;
+}
+/* 简介 */
+.xqbox2{
+  width: 100vw;
+  background-color: #eeeeee;
+}
+.nr1{
+  background-color: #fff;
+}
+.xqbox2 .jiej{
+  width: 710rpx;
+  padding-bottom: 20rpx;
+  margin: 0 auto;
+  border-bottom: 1rpx solid rgb(121, 120, 120);
+  letter-spacing: 1rpx;
+}
+.xqbox2 .jiej .js {
+  display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 3;
+  overflow: hidden;
+  margin-bottom: 20rpx;
+}
+/* 弹窗 */
+  
+/* 点评 */
+.diaoping{
+  width: 710rpx;
+  padding: 20rpx 0;
+  margin: 0 auto;
+  display: flex;
+}
+.diaoping > text{
+  font-size: 36rpx;
+  color: #1280DF;
+  margin-right: 10rpx;
+  font-weight: 700;
+}
+/* 服务优惠 */
+.nr2{
+  background-color: #fff;
+  margin: 20rpx 0;
+}
+.fuwu{
+  width: 710rpx;
+  padding: 20rpx 0;
+  margin: 0 auto;
+}
+.fuwu .fw,.yh2{
+  display: flex;
+  margin-top: 10rpx;
+}
+.fuwu .fw image,.yh2 image{
+  width: 30rpx;
+  height: 30rpx;
+  border-radius: 50%;
+  display: block;
+}
+.nr3{
+  width: 720rpx;
+  background-color: #fff;
+  margin: 0 auto;
+  border-radius: 15rpx;
+  text-align: center;
+  padding: 20rpx 0;
+}
+/* 推荐 */
+.nrtj{
+  width: 710rpx;
+  margin: 20px auto;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 160rpx;
+}
+.nrtj .pk{
+  width: 49%;
+  height: 490rpx;
+  background-color: #fff;
+  border-radius: 20rpx;
+  overflow: hidden;
+  box-shadow: 0 -3px 10px 1px rgba(0, 0, 0, .1);
+}
+.nrtj .pk image{
+  width: 100%;
+  height: 73%;
+}
+.nrtj .pk p{
+  display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 26rpx;
+  margin: 0 20rpx;
+}
+/* 底部导航栏 */
+.dib{
+  position: fixed;
+  display: flex;
+  bottom: 0;
+  left: 0;
+  width: 100vw;
+  height: 120rpx;
+  background-color: #fff;
+}
+.dib .did_tp, .did_bt{
+  width: 50%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.did_tp .didtp{
+  display: flex;
+  flex-direction: column;
+  font-size: 26rpx;
+  text-align: center;
+}
+.did_tp .didtp image{
+  width: 65rpx;
+  height: 65rpx;
+}
+.did_bt view {
+  flex: 1;
+  height: 70%;
+  margin-right: 20rpx;
+  margin-top: 15rpx;
+  border-radius: 15rpx;
+  text-align: center;
+  line-height: 80rpx;
+}
+.did_bt view:nth-child(1){
+  background-color: #FFF1E6;
+  color: #F36A02;
+}
+.did_bt view:nth-child(2){
+  background:linear-gradient(to left,#FE8005,#FFA812);
+  color: #fff;
+}

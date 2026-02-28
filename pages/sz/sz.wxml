@@ -1,0 +1,4 @@
+<!--pages/sz/sz.wxml-->
+<view style="width: 100rpx;height: 100rpx;background-color: aqua;"bindtap="cancledeng">
+  退出
+</view>

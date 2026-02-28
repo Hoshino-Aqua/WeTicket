@@ -1,0 +1,72 @@
+/* 在线链接服务仅供平台体验和调试使用，平台不承诺服务的稳定性，企业客户需下载字体包自行发布使用并做好备份。 */
+@font-face {
+  font-family: 'iconfont';  /* Project id 4318421 */
+  src: url('//at.alicdn.com/t/c/font_4318421_6fttxzk4skm.woff2?t=1699366176637') format('woff2'),
+       url('//at.alicdn.com/t/c/font_4318421_6fttxzk4skm.woff?t=1699366176637') format('woff'),
+       url('//at.alicdn.com/t/c/font_4318421_6fttxzk4skm.ttf?t=1699366176637') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-shezhi:before {
+  content: "\e614";
+}
+
+.icon-yijianfankui01:before {
+  content: "\e62e";
+}
+
+.icon-fenlei:before {
+  content: "\e601";
+}
+
+.icon-jiantou:before {
+  content: "\e86a";
+}
+
+.icon-wode:before {
+  content: "\e61b";
+}
+
+.icon-jian:before {
+  content: "\e664";
+}
+
+.icon-shouye:before {
+  content: "\e7e7";
+}
+
+.icon-icon-:before {
+  content: "\e64c";
+}
+
+.icon-bangzhu:before {
+  content: "\e62f";
+}
+
+.icon-kefu:before {
+  content: "\e600";
+}
+
+.icon-sousuokuang_sousuo:before {
+  content: "\e602";
+}
+
+.icon-dingdan:before {
+  content: "\e60e";
+}
+
+.icon-tuijian:before {
+  content: "\ec63";
+}
+
+.icon-gouwucheman:before {
+  content: "\e603";
+}
+

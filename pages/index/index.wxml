@@ -1,0 +1,81 @@
+<!--index.wxml-->
+<!--搜索-->
+<view class="search">
+  <view class="l">
+    <text class="iconfont icon-sousuokuang_sousuo"></text>
+    <form action="#">
+      <input type="text" placeholder="搜一搜" />
+    </form>
+  </view>
+</view>
+<!-- 九宫格 -->
+<view class="grids">
+  <view class="item" style="background-color:#1EC6B7;" bindtap="gostartly">
+    <image src="/images/ly.png"></image><text>旅游</text>
+  </view>
+  <view class="item" style="background-color:#FF923F;" bindtap="gostartgl">
+    <image src="/images/gl.png"></image>
+    <text>旅游攻略</text>
+  </view>
+</view>
+<!--轮播图-->
+<view class="nr">
+  <swiper indicator-dots="true" autoplay="true" interval="2000" circular="true">
+    <swiper-item>
+      <image src="/images/banner_1.png"></image>
+    </swiper-item>
+    <swiper-item>
+      <image src="/images/banner_2.png"></image>
+    </swiper-item>
+    <swiper-item>
+      <image src="/images/banner_3.png"></image>
+    </swiper-item>
+  </swiper>
+  <!-- 内容 -->
+  <view class="tj">
+    <view style="font-weight: 700;">热门活动</view>
+    <view class="gd2">更多 》</view>
+  </view>
+  <view class="tp">
+    <view class="item">
+      <view>
+        <text>现金红包</text>
+        <text class="mf">邀好友免费领</text>
+      </view>
+      <image src="/images/xianjinhongbao.png" mode="" />
+    </view>
+    <view class="item">
+      <view>
+        <text>折扣活动</text>
+        <text class="mf">邀好友免费领</text>
+      </view>
+      <image src="/images/zhekouhuodong.png" mode="" />
+    </view>
+    <view class="item">
+      <view>
+        <text>限时送票</text>
+        <text class="mf">邀好友免费领</text>
+      </view>
+      <image src="/images/ic_xsmf.png" mode="" />
+    </view>
+  </view>
+  <view class="nr2">
+    <view class="bk" bindtap="godetail" data-postId="{{listData[0]._id}}">
+      <image src="{{listData[0].src}}" mode=""/>
+      <text>{{listData[0].brief}}</text>
+      <view>{{listData[0].text}}</view>
+    </view>
+    <view class="bk2" bindtap="godetail" data-postId="{{listData[1]._id}}">
+      <image src="{{listData[1].src}}" mode=""/>
+      <text>{{listData[0].brief}}</text>
+      <view>{{listData[0].text}}</view>
+    </view>
+  </view>
+  <!-- <view class="nr2" id="a{{index}}" wx:for="{{listData}}" wx:key="_id">
+    <view class="{{item.class}}" bindtap="addToCart">
+      <image src="{{item.src}}"/>
+      <text>{{item.brief}}</text>
+      <view>{{item.text}}</view>
+    </view>
+  </view> -->
+</view>
